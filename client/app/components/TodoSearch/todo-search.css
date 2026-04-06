@@ -1,0 +1,36 @@
+.todo-search{
+  background: transparent;
+  border-radius: var(--todo-corner-small);
+  box-shadow: none;
+  outline: none;
+  border:none; 
+  padding:16px;
+  font-size: 2rem;
+  color: var(--todo-on-bg);
+  width: 100%;
+  padding-left:0;
+}
+.todo-search__container{
+  position: relative;
+}
+.todo-search__reset-btn{
+  font-family: sans-serif;
+  background-color: var(--todo-primary);
+  color: var(--todo-on-primary); 
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:none;
+  box-shadow: none;
+  &:disabled{
+    opacity: .2;
+    background-color:var(--todo-bg);
+  }
+}

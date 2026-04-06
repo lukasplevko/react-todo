@@ -1,0 +1,11 @@
+.todo-items{
+  display:flex;
+  flex-flow: column;
+  align-items: center;
+}
+.todo-items__list{
+    display: flex;
+    flex-flow: column;
+    row-gap: 1rem;
+    list-style-type:none;
+  }

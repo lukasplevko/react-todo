@@ -1,0 +1,53 @@
+:root{
+  --todo-bg: #2b2b2b;
+  --todo-on-bg: #e0e0e0 ;
+  --todo-surface: #515151;
+  --todo-on-surface: #ffffff;
+  --todo-surface-variant:#373737; 
+  --todo-surface-dark: #040404;
+  --todo-primary: #cfa36e;
+  --todo-primary-variant: #c28b48;
+  --todo-on-primary: #ffffff;
+  --todo-warning: #df9c79;
+  --todo-on-warning: #ffffff;
+  --todo-danger: #f08080;
+  --todo-on-danger: #ffffff;
+  --todo-success:#57bca6; 
+  --todo-success-dimmed:#23574c;
+  --todo-corner-small: .5rem;
+}
+*,html{
+  box-sizing: border-box;
+  margin: 0;
+  padding:0;
+}
+body{
+  font-family:'Times New Roman', serif; 
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: -0.2;
+  background: var(--todo-bg);
+  color: var(--todo-on-bg);
+  &::before{
+    content: '';
+    position: absolute;
+    inset:0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.1'/%3E%3C/svg%3E");;
+  pointer-events: none;
+  }
+}
+.btn{
+  border: none;
+  background-color: var(--todo-primary);
+  color: var(--todo-on-primary);
+  padding: .5rem 1rem;
+  border-radius: var(--todo-corner-small);
+  text-decoration: none;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+  &:hover{
+    background-color: var(--todo-primary-variant);
+  }
+}
+
