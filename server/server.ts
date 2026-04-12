@@ -8,5 +8,9 @@ const server = Bun.serve({
     }
   }
 })
+process.on('SIGINT', () => {
+  server.stop();
+  process.exit(0);
+})
 console.log(`Listening on ${server.url}`)
 

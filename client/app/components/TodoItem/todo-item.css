@@ -39,9 +39,15 @@
   letter-spacing: -0.15;
   max-width:20ch;
 }
-.todo-item__created-date{
- font-size: .8rem;
- padding: 0 0.25rem;
+.todo-item__edit-button{
+ font-size: 1rem;
+ cursor: pointer;
+ padding: .5rem 1rem;
+ border:none;
+ color: #fff;
  border-radius: .25rem;
- background-color: var(--todo-bg)
+ background-color: var(--todo-bg);
+ &:hover{
+  background-color: var(--todo-surface)
+ }
 }

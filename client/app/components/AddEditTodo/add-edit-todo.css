@@ -1,9 +1,8 @@
-.add-new-todo{
+.add-edit-todo{
+  max-width: 500px;
   position: absolute;
   bottom: 0;
   box-shadow: 0px -8px 65px 0px rgba(0,0,0,0.35);
--webkit-box-shadow: 0px -8px 65px 0px rgba(0,0,0,0.35);
--moz-box-shadow: 0px -8px 65px 0px rgba(0,0,0,0.35);
   width: 100%;
   background-color: var(--todo-surface-variant);
   border-radius: var(--todo-corner-small) var(--todo-corner-small) 0 0;
